@@ -1,0 +1,13 @@
+{
+    "servers": {
+        "hal9000": {
+        "type": "stdio",
+        "command": "cargo",
+        "args": ["run", "--quiet"],
+        "cwd": "${workspaceFolder}",
+        "env": {
+            "RUST_LOG": "info"
+            }
+        }
+    }
+}
